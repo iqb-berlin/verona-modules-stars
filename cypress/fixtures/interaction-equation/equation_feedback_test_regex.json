@@ -25,12 +25,18 @@
       "variableId": "EQUATION",
       "responseComplete": "ON_ANY_RESPONSE",
       "codingSource": "REGEX_FRACTION",
-      "codingSourceParameter": "^(.*)_\\d+$",
+      "codingSourceParameter": "^(.*)_[^_]*$",
       "codes": [
+        {
+          "method": "EQUALS",
+          "parameter": "7+8",
+          "code": 1,
+          "score": 1
+        },
         {
           "method": "REGEX_MATCH",
           "parameter": "_\\+_",
-          "code": 1,
+          "code": 2,
           "score": 1
         }
       ]
